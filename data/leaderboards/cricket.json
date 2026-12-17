@@ -5,58 +5,64 @@
   "limit": 50,
   "scores": [
     {
+      "name": "JAM",
+      "score": 1220,
+      "date": "2026-12-17T03:06:50.022Z",
+      "rank": 1
+    },
+    {
       "name": "JOEPUTT",
       "score": 1210,
       "date": "2026-05-14T02:22:12.229Z",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "JOEPUTT",
       "score": 1140,
       "date": "2026-05-18T21:16:27.058Z",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "JOEPUTT",
       "score": 880,
       "date": "2026-05-21T21:15:13.445Z",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "JOEPUTT",
       "score": 810,
       "date": "2026-05-06T02:54:27.359Z",
-      "rank": 4
+      "rank": 5
     },
     {
       "name": "JOEPUTT",
       "score": 770,
       "date": "2026-06-07T03:10:32.462Z",
-      "rank": 5
+      "rank": 6
     },
     {
       "name": "JDL",
       "score": 690,
       "date": "2026-07-19T02:19:15.086Z",
-      "rank": 6
+      "rank": 7
     },
     {
       "name": "JOEPUTT",
       "score": 650,
       "date": "2026-05-08T03:02:23.456Z",
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "D-MONEY",
       "score": 550,
       "date": "2026-05-17T01:35:06.151Z",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "D-MONEY",
       "score": 440,
       "date": "2026-06-07T02:48:22.902Z",
-      "rank": 9
+      "rank": 10
     }
   ]
 }
