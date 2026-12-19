@@ -5,28 +5,34 @@
   "limit": 50,
   "scores": [
     {
+      "name": "LAZZ",
+      "score": 6,
+      "date": "2026-12-19T02:59:58.214Z",
+      "rank": 1
+    },
+    {
       "name": "JOEPUTT",
       "score": 4,
       "date": "2026-12-19T02:20:41.001Z",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "BOB",
       "score": 3,
       "date": "2026-12-19T02:21:28.825Z",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "LAZZ",
       "score": 1,
       "date": "2026-12-19T02:20:24.344Z",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "TOM",
       "score": 1,
       "date": "2026-12-19T02:20:54.883Z",
-      "rank": 4
+      "rank": 5
     }
   ]
 }
