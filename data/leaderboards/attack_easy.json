@@ -3,5 +3,13 @@
   "version": 1,
   "sort": "desc",
   "limit": 50,
-  "scores": []
+  "scores": [
+    {
+      "runId": "5d6d5bc7ad712938",
+      "name": "JOEPUTT",
+      "score": 23970,
+      "date": "2026-12-23T16:46:20.428Z",
+      "rank": 1
+    }
+  ]
 }
