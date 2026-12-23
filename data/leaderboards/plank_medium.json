@@ -5,10 +5,16 @@
   "limit": 50,
   "scores": [
     {
+      "name": "LAZZ",
+      "score": 123,
+      "date": "2026-12-23T17:42:44.190Z",
+      "rank": 1
+    },
+    {
       "name": "JOEPUTT",
       "score": 8,
       "date": "2026-12-19T15:30:27.458Z",
-      "rank": 1
+      "rank": 2
     }
   ]
 }
