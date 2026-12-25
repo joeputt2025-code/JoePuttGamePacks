@@ -6,27 +6,33 @@
   "scores": [
     {
       "name": "JOEPUTT",
+      "score": 281,
+      "date": "2026-12-25T04:06:37.600Z",
+      "rank": 1
+    },
+    {
+      "name": "JOEPUTT",
       "score": 242,
       "date": "2026-12-23T17:43:05.017Z",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "LAZZ",
       "score": 123,
       "date": "2026-12-23T17:42:44.190Z",
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "AAA",
       "score": 92,
       "date": "2026-12-23T17:42:53.501Z",
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "JOEPUTT",
       "score": 8,
       "date": "2026-12-19T15:30:27.458Z",
-      "rank": 4
+      "rank": 5
     }
   ]
 }
