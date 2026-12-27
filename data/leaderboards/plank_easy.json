@@ -3,5 +3,12 @@
   "version": 1,
   "sort": "desc",
   "limit": 50,
-  "scores": []
+  "scores": [
+    {
+      "name": "JOEPUTT",
+      "score": 162,
+      "date": "2026-12-27T02:17:59.374Z",
+      "rank": 1
+    }
+  ]
 }
